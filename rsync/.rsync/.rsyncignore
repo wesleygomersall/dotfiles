@@ -1,0 +1,30 @@
+# Genomes
+Genomes
+miniconda3
+jalview
+Public
+igv
+Appimages
+
+
+# dotfiles
+.anaconda
+.gphoto
+.themes
+.igv
+.jswingreader
+.gnome
+.icons
+.conda
+.java
+.biojs_templates
+.vim
+.var
+.npm
+.linuxmint
+.thunderbird
+.nvm
+.mozilla
+.cache
+.pgap
+.local
