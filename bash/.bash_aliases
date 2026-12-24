@@ -16,5 +16,5 @@ alias claer='clear'
 #scripts
 scripts_dir='$HOME/.bash_wkg/scripts'
 alias tm="$scripts_dir/tmux_new_or_attach.sh"
-alias gbacc_2fasta="$HOME/ncbi_data/efetch_ByGenBank_Acc.sh"
-alias targz="$HOME/multi_targz.sh"
+alias gbacc_2fasta="$scripts_dir/ncbi_data/efetch_ByGenBank_Acc.sh"
+alias targz="$scripts_dir/multi_targz.sh"
