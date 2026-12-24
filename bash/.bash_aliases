@@ -14,7 +14,6 @@ alias newnote='vim $(printf %s "note_wkg_" $(date "+%Y%m%d-%I.%M%p") ".md")'
 alias claer='clear'
 
 #scripts
-scripts_dir='$HOME/.bash_wkg/scripts'
-alias tm="$scripts_dir/tmux_new_or_attach.sh"
-alias gbacc_2fasta="$scripts_dir/ncbi_data/efetch_ByGenBank_Acc.sh"
-alias targz="$scripts_dir/multi_targz.sh"
+alias tm="$HOME/.local/bin/tmux_new_or_attach.sh"
+alias gbacc_2fasta="$HOME/.local/bin/ncbi_data/efetch_ByGenBank_Acc.sh"
+alias targz="$HOME/.local/bin/multi_targz.sh"

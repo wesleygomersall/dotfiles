@@ -110,7 +110,9 @@ if [ -f ~/.bash_aliases ]; then
 fi
 
 # add custom functions to interactive shell
-for f in ~/.bash_wkg/functions/*; do source $f; done
+if [ -f ~/.bash_functions ]; then
+    . ~/.bash_functions
+fi
 
 # Print my todo list 
 if [ -f ~/todo ]; then
