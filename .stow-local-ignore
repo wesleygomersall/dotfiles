@@ -1,4 +1,9 @@
 /.git
 /.gitignore
-^/README.*
+
 ^/rsync
+
+^/apt_install.sh
+^/stow_all.sh
+
+^/README.*
