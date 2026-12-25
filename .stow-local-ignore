@@ -2,6 +2,7 @@
 /.gitignore
 
 ^/rsync
+^/backup_configs
 
 ^/apt_install.sh
 ^/stow_all.sh
