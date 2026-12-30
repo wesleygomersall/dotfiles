@@ -119,6 +119,11 @@ if [ -f ~/todo ]; then
     cat ~/todo | sed -n -e '/# TODO/,$p'
 fi
 
+# src API keys
+if [ -f ~/.secret_keys ]; then
+    . ~/.secret_keys
+fi
+
 # enable programmable completion features (you don't need to enable
 # this, if it's already enabled in /etc/bash.bashrc and /etc/profile
 # sources /etc/bash.bashrc).
