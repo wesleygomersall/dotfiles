@@ -2,7 +2,7 @@
 
 sudo apt update && sudo apt upgrade -y
 
-sudo apt install \
+sudo apt install -y \
     git \
     stow \
     vim \
@@ -11,3 +11,8 @@ sudo apt install \
     bat
 
 sudo apt autoremove && sudo apt autoclean
+
+# neovim
+sudo apt install -y neovim npm
+npm i -g bash-language-server
+npm i -g pyright
