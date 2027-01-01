@@ -14,5 +14,4 @@ sudo apt autoremove && sudo apt autoclean
 
 # neovim
 sudo apt install -y neovim npm
-npm i -g bash-language-server
-npm i -g pyright
+sudo npm i -g bash-language-server pyright
